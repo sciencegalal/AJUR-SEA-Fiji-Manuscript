@@ -1,0 +1,16 @@
+survey_area,site,site_name,day,date,group
+PR-D1-A,PR,Point Reef,1,2024-07-28,A
+PR-D1-B,PR,Point Reef,1,2024-07-28,B
+PR-D1-C,PR,Point Reef,1,2024-07-28,C
+PR-D2-A,PR,Point Reef,2,2024-07-29,A
+PR-D2-B,PR,Point Reef,2,2024-07-29,B
+PR-D2-C,PR,Point Reef,2,2024-07-29,C
+DB-D3-A,DB,Dere Bay,3,2024-07-31,A
+DB-D3-B,DB,Dere Bay,3,2024-07-31,B
+DB-D3-C,DB,Dere Bay,3,2024-07-31,C
+DB-D4-A,DB,Dere Bay,4,2024-08-01,A
+DB-D4-B,DB,Dere Bay,4,2024-08-01,B
+DB-D4-C,DB,Dere Bay,4,2024-08-01,C
+GA-D5-A,GA,Great Astrolabe Reef,5,2024-08-05,A
+GA-D5-B,GA,Great Astrolabe Reef,5,2024-08-05,B
+GA-D5-C,GA,Great Astrolabe Reef,5,2024-08-05,C
